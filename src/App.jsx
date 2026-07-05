@@ -6,7 +6,7 @@ function App() {
       <TodoApp />
 
       <footer className="mt-12 text-center text-sm text-gray-500 font-medium pb-8">
-        <p></p>
+        <p>Fait par <a href="">Thimbo Alpha</a></p>
       </footer>
     </div>
   );
